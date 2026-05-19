@@ -1,0 +1,88 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+header{
+    background:black;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background-image:url("https://images.unsplash.com/photo-1518611012118-696072aa579a");
+    background-size:cover;
+    background-position:center;
+    height:500px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    color:white;
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:orange;
+    color:black;
+}
+
+button:hover{
+    background:white;
+}
+
+.kartice{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    padding-bottom:15px;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+}
+
+.kontakt{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+form{
+    width:300px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+input,textarea{
+    margin:10px 0;
+    padding:10px;
+}
